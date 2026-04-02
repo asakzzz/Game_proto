@@ -1,6 +1,6 @@
 # TO RUN
 
-in terminal type 'make hello_world run delete'
+in terminal type 'make all run delete'
 
 
 
